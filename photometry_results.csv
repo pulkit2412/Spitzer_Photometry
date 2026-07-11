@@ -1,0 +1,2 @@
+Image,Band,X,Y,Aperture Radius,Inner Radius,Outer Radius,Raw Counts,Background Median,Background Counts,Net Counts,Pixel Scale (arcsec/pixel),Flux (Jy/pixel),Integrated Flux (Jy),Magnitude,Magnitude Error
+C:/Users/Adm/Downloads/HD165459image_Level-2-PBCD-IRAC-4.5um.fits,IRAC2,1222.54,567.54,10.0,12.0,20.0,33754.232103213675,2.335780143737793,733.8069739967561,33020.42512921692,0.6000012,1.9764504629293392e-05,0.2794065815985916,7.020778612823403,0.02054442769278846
